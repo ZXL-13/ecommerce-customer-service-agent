@@ -1,0 +1,134 @@
+{
+  "today": "2026-12-27",
+  "customers": {
+    "U1001": {"name": "林晓", "level": "黄金会员", "phone_tail": "8823"},
+    "U1002": {"name": "周航", "level": "普通会员", "phone_tail": "1046"}
+  },
+  "orders": [
+    {
+      "order_no": "EC20261201001",
+      "user_id": "U1001",
+      "sku": "SKU-EAR-001",
+      "product": "静音无线蓝牙耳机 Pro",
+      "quantity": 1,
+      "unit_price": 299.0,
+      "paid": 299.0,
+      "status": "shipped",
+      "created_at": "2026-12-01",
+      "shipped_at": "2026-12-26",
+      "delivered_at": null,
+      "address": "上海市徐汇区（示例地址）",
+      "logistics": {
+        "carrier": "顺丰速运",
+        "tracking_no": "SF1439002026122601",
+        "latest": "2026-12-27 08:10 上海徐汇集散中心 派送中，快递员 王师傅（电话已脱敏）",
+        "expected": "2026-12-27 18:00 前送达"
+      }
+    },
+    {
+      "order_no": "EC20261215002",
+      "user_id": "U1001",
+      "sku": "SKU-JUICER-002",
+      "product": "便携榨汁杯",
+      "quantity": 1,
+      "unit_price": 129.0,
+      "paid": 129.0,
+      "status": "delivered",
+      "created_at": "2026-12-15",
+      "shipped_at": "2026-12-16",
+      "delivered_at": "2026-12-18",
+      "address": "上海市徐汇区（示例地址）",
+      "logistics": {
+        "carrier": "中通快递",
+        "tracking_no": "ZT7720261218002",
+        "latest": "2026-12-18 14:22 已签收，签收人：本人",
+        "expected": "已送达"
+      }
+    },
+    {
+      "order_no": "EC20261226003",
+      "user_id": "U1001",
+      "sku": "SKU-KEY-003",
+      "product": "机械键盘 K87",
+      "quantity": 1,
+      "unit_price": 399.0,
+      "paid": 399.0,
+      "status": "paid",
+      "created_at": "2026-12-26",
+      "shipped_at": null,
+      "delivered_at": null,
+      "address": "上海市徐汇区（示例地址）",
+      "logistics": null
+    },
+    {
+      "order_no": "EC20261120004",
+      "user_id": "U1001",
+      "sku": "SKU-PJ-004",
+      "product": "加绒睡衣套装",
+      "quantity": 1,
+      "unit_price": 159.0,
+      "paid": 159.0,
+      "status": "delivered",
+      "created_at": "2026-11-20",
+      "shipped_at": "2026-11-21",
+      "delivered_at": "2026-12-22",
+      "address": "上海市徐汇区（示例地址）",
+      "logistics": {
+        "carrier": "韵达快递",
+        "tracking_no": "YD3320261222004",
+        "latest": "2026-12-22 11:05 已签收，本人签收",
+        "expected": "已送达"
+      }
+    },
+    {
+      "order_no": "EC20261220005",
+      "user_id": "U1001",
+      "sku": "SKU-MUG-005",
+      "product": "陶瓷马克杯",
+      "quantity": 2,
+      "unit_price": 39.9,
+      "paid": 79.8,
+      "status": "delivered",
+      "created_at": "2026-12-20",
+      "shipped_at": "2026-12-21",
+      "delivered_at": "2026-12-24",
+      "address": "上海市徐汇区（示例地址）",
+      "logistics": {
+        "carrier": "圆通速递",
+        "tracking_no": "YT8820261224005",
+        "latest": "2026-12-24 16:40 已签收，放置丰巢快递柜",
+        "expected": "已送达"
+      }
+    },
+    {
+      "order_no": "EC20261210006",
+      "user_id": "U1002",
+      "sku": "SKU-EAR-001",
+      "product": "静音无线蓝牙耳机 Pro",
+      "quantity": 1,
+      "unit_price": 299.0,
+      "paid": 279.0,
+      "status": "delivered",
+      "created_at": "2026-12-10",
+      "shipped_at": "2026-12-11",
+      "delivered_at": "2026-12-13",
+      "address": "安徽省合肥市（示例地址）",
+      "logistics": {
+        "carrier": "顺丰速运",
+        "tracking_no": "SF1439002026121306",
+        "latest": "2026-12-13 10:30 已签收",
+        "expected": "已送达"
+      }
+    }
+  ],
+  "products": [
+    {"sku": "SKU-EAR-001", "name": "静音无线蓝牙耳机 Pro", "aliases": ["蓝牙耳机", "耳机"], "price": 299.0, "promo": "满 300 减 30", "stock": 186, "category": "数码配件", "return_policy": "seven_day", "warranty": "1 年只换不修", "rating": 4.8, "highlights": "主动降噪、单次续航 8 小时、双设备连接"},
+    {"sku": "SKU-JUICER-002", "name": "便携榨汁杯", "aliases": ["榨汁杯", "榨汁机"], "price": 129.0, "promo": "第二件 8 折", "stock": 64, "category": "厨房小电", "return_policy": "seven_day", "warranty": "1 年", "rating": 4.6, "highlights": "USB-C 充电、350ml、可拆洗"},
+    {"sku": "SKU-KEY-003", "name": "机械键盘 K87", "aliases": ["键盘", "机械键盘"], "price": 399.0, "promo": "学生认证立减 20", "stock": 32, "category": "数码配件", "return_policy": "seven_day", "warranty": "2 年", "rating": 4.7, "highlights": "87 键、热插拔轴体、三模连接"},
+    {"sku": "SKU-PJ-004", "name": "加绒睡衣套装", "aliases": ["睡衣", "家居服"], "price": 159.0, "promo": "无", "stock": 210, "category": "服饰内衣", "return_policy": "no_reason_excluded", "warranty": "无", "rating": 4.5, "highlights": "贴身衣物，非质量问题不支持 7 天无理由"},
+    {"sku": "SKU-MUG-005", "name": "陶瓷马克杯", "aliases": ["马克杯", "杯子"], "price": 39.9, "promo": "买二送杯垫", "stock": 500, "category": "家居日用", "return_policy": "seven_day", "warranty": "签收 48 小时内破损包赔", "rating": 4.9, "highlights": "330ml、可微波炉加热"},
+    {"sku": "SKU-STAND-006", "name": "铝合金手机支架", "aliases": ["手机支架", "支架"], "price": 49.0, "promo": "无", "stock": 340, "category": "数码配件", "return_policy": "seven_day", "warranty": "1 年", "rating": 4.6, "highlights": "可折叠、360° 旋转"},
+    {"sku": "SKU-PB-007", "name": "充电宝 20000mAh", "aliases": ["充电宝", "移动电源"], "price": 149.0, "promo": "满 200 减 20", "stock": 97, "category": "数码配件", "return_policy": "seven_day", "warranty": "1 年", "rating": 4.7, "highlights": "22.5W 快充、可上飞机"},
+    {"sku": "SKU-TBRUSH-008", "name": "声波电动牙刷", "aliases": ["电动牙刷", "牙刷"], "price": 199.0, "promo": "赠替换刷头 2 支", "stock": 58, "category": "个护电器", "return_policy": "no_reason_excluded", "warranty": "1 年", "rating": 4.8, "highlights": "5 档模式、IPX7 防水"}
+  ]
+}
